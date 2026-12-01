@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shubanitha Chakkaravarthi | Portfolio</title>
+<meta name="description" content="Portfolio of Shubanitha Chakkaravarthi, ECE student working on embedded systems, IoT, and web development.">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --accent: #b5452b;
+    --border: #e6e2da;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141414;
+      --surface: #1d1d1d;
+      --text: #f2f0eb;
+      --muted: #a8a49c;
+      --accent: #e9866b;
+      --border: #2e2e2e;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141414;
+    --surface: #1d1d1d;
+    --text: #f2f0eb;
+    --muted: #a8a49c;
+    --accent: #e9866b;
+    --border: #2e2e2e;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: Georgia, "Times New Roman", serif; line-height: 1.6;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header.hero { padding: 72px 0 48px; border-bottom: 1px solid var(--border); }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 8px; line-height: 1.15; }
+  .role { color: var(--accent); font-size: 1.15rem; margin: 0 0 16px; }
+  .intro { max-width: 680px; color: var(--muted); margin: 0 0 24px; }
+  .links a {
+    display: inline-block; margin: 0 10px 8px 0; padding: 8px 14px;
+    border: 1px solid var(--border); border-radius: 6px; color: var(--text);
+    text-decoration: none; font-family: system-ui, sans-serif; font-size: 0.92rem;
+  }
+  .links a:hover, .links a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  nav.top { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--border); z-index: 5; }
+  nav.top .wrap { display: flex; gap: 18px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; font-family: system-ui, sans-serif; font-size: 0.9rem; }
+  nav.top a { color: var(--muted); text-decoration: none; }
+  nav.top a:hover { color: var(--accent); }
+  section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font-size: 1.5rem; margin: 0 0 20px; }
+  .projects { display: grid; gap: 18px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 22px;
+  }
+  .card h3 { margin: 0 0 4px; font-size: 1.2rem; }
+  .meta { font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--accent); margin: 0 0 10px; }
+  .card p { margin: 0 0 10px; color: var(--muted); }
+  .card ul { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span {
+    font-family: system-ui, sans-serif; font-size: 0.78rem; padding: 3px 9px;
+    border-radius: 999px; background: var(--bg); border: 1px solid var(--border); color: var(--muted);
+  }
+  .card a { color: var(--accent); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  ul.plain { list-style: none; padding: 0; margin: 0; color: var(--muted); }
+  ul.plain li { padding: 6px 0; border-bottom: 1px dashed var(--border); }
+  ul.plain li:last-child { border-bottom: none; }
+  .edu strong { color: var(--text); }
+  .edu p { margin: 0 0 14px; color: var(--muted); }
+  footer { padding: 32px 0 48px; color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.88rem; }
+  @media (max-width: 680px) {
+    .two { grid-template-columns: 1fr; }
+    header.hero { padding: 48px 0 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Shubanitha Chakkaravarthi</h1>
+    <p class="role">Electronics &amp; Communication Engineering Student</p>
+    <p class="intro">Third-year ECE student building at the point where hardware meets software. I work on embedded systems, IoT, and full-stack web development, from ESP32 firmware to live web applications.</p>
+    <div class="links">
+      <a href="mailto:shubanithachakkaravarthi@gmail.com">Email</a>
+      <a href="https://bunnybakers.netlify.app" target="_blank" rel="noopener">BB Bites (live site)</a>
+      <a href="https://github.com/ShubanithaChakkaravarthi" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/shubanitha-chakkaravarthi-46540b338" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Workshops &amp; Training</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <article class="card">
+        <h3>TraffixAI: Smart Traffic Signal Controller</h3>
+        <p class="meta">IoT Application &middot; 2 weeks &middot; Ambulance priority</p>
+        <p>A real-time 4-way junction controller that counts vehicles and pedestrians per lane using TensorFlow.js (COCO-SSD) and sets signal timing based on priority.</p>
+        <ul>
+          <li>Signal priority: ambulance first, then pedestrian all-red hold, then traffic density</li>
+          <li>ESP32-driven R/Y/G/B signal lights, a vehicle-count LED, and a 20x4 LCD display over WiFi</li>
+          <li>GREEN to YELLOW to RED state machine with webcam, IP-camera, and video inputs</li>
+        </ul>
+        <div class="tags"><span>ESP32</span><span>TensorFlow.js</span><span>COCO-SSD</span><span>WiFi</span><span>State machine</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Auto Cut-Off Energy Saver Switch Box</h3>
+        <p class="meta">Embedded Systems &middot; 1 month</p>
+        <p>A power management unit that monitors load and cuts it off automatically to improve energy efficiency.</p>
+        <ul>
+          <li>Automatic load cutoff with real-time monitoring</li>
+          <li>Web-based control interface</li>
+        </ul>
+        <div class="tags"><span>ESP32</span><span>RTC module</span><span>Current sensor</span><span>Relay circuit</span></div>
+      </article>
+
+      <article class="card">
+        <h3>BB Bites: E-Commerce Bakery Website</h3>
+        <p class="meta">Full-Stack Web Application &middot; 2 months &middot; <a href="https://bunnybakers.netlify.app" target="_blank" rel="noopener">Live site</a></p>
+        <p>A responsive online storefront for a homemade bakery venture, with a customer-facing shop and an admin side for managing orders.</p>
+        <ul>
+          <li>Product catalog and shopping cart</li>
+          <li>Order management and admin dashboard</li>
+        </ul>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Real-Time Human Detection Using CNN</h3>
+        <p class="meta">Machine Learning + Embedded Systems &middot; Working prototype</p>
+        <p>A convolutional neural network for real-time human detection on edge devices, demonstrating embedded vision for automation and IoT.</p>
+        <div class="tags"><span>CNN</span><span>Edge ML</span><span>Embedded vision</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Scentinel-AI</h3>
+        <p class="meta">Smart India Hackathon (SIH) Project</p>
+        <p>I built the user interface for an AI-powered environmental monitoring system, with responsive dashboards for sensor data visualization and real-time alert management.</p>
+        <div class="tags"><span>UI development</span><span>Data visualization</span><span>Dashboards</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="two">
+      <div>
+        <ul class="plain">
+          <li>Embedded systems &amp; microcontroller design (ESP32)</li>
+          <li>IoT applications &amp; sensor monitoring</li>
+          <li>Full-stack web development (HTML, CSS, JavaScript, Firebase)</li>
+          <li>Computer vision &amp; edge ML (TensorFlow.js, CNNs)</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="plain">
+          <li>Programming: C, Python, Java</li>
+          <li>Database: MySQL</li>
+          <li>Tools: Arduino IDE, Proteus, MATLAB, MS Office</li>
+          <li>Languages: Tamil, English</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <p><strong>B.E. Electronics &amp; Communication Engineering</strong><br>Sri Shakthi Institute of Engineering and Technology, 2024&ndash;2028<br>CGPA: 8.76/10 (till date)</p>
+    <p><strong>Higher Secondary</strong>, Vetri Vikaas Public School, CBSE Board, 2024: 85.4%<br><strong>Secondary</strong>, Vetri Vikaas Public School, CBSE Board, 2020: 85.2%</p>
+  </section>
+
+  <section id="experience">
+    <h2>Workshops &amp; Training</h2>
+    <div class="two">
+      <ul class="plain">
+        <li>Embuzz Technologies Workshop, 2-day technical workshop, 2025</li>
+        <li>MATLAB Onramp, MathWorks</li>
+        <li>Digital Signal Processing Onramp, MathWorks</li>
+        <li>Google AI Essentials</li>
+      </ul>
+      <ul class="plain">
+        <li>Enthutech, Career Ladder, Sree Mahalakshmi Technologies Solutions, Robo Miracle: 1-week college-arranged programs</li>
+        <li>Ball badminton, college sports team</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="intro" style="margin:0 0 12px;">Open to embedded systems and IoT internships and entry-level roles.</p>
+    <p style="margin:0;"><a href="mailto:shubanithachakkaravarthi@gmail.com" style="color:var(--accent);">shubanithachakkaravarthi@gmail.com</a> &middot; Coimbatore, Tamil Nadu, India</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Shubanitha Chakkaravarthi &middot; Built with plain HTML, CSS, and JavaScript</div>
+</footer>
+
+</body>
+</html>
